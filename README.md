@@ -19,13 +19,6 @@ Ce projet met en œuvre un service Web SOAP (`HelloService`) en Java 21 avec **A
 ```text
 TP12_LAB12/
 ├── pom.xml
-├── captures/
-│   ├── 1.png
-│   ├── 2.png
-│   ├── 3.png
-│   ├── 4.png
-│   ├── 5.png
-│   └── 6.png
 └── src/main/java/org/example/
     ├── Main.java                          # Lanceur alternatif sur le port 8080
     ├── api/
